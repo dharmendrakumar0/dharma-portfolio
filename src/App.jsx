@@ -11,6 +11,12 @@ import BlurBlob from './components/BlurBlob';
 const App = () => {
   return (
     <div className="bg-[#050414]">
+      <div
+        role="status"
+        className="fixed inset-x-0 bottom-0 z-[60] flex min-h-12 items-center justify-center border-t border-amber-300/20 bg-amber-400 px-4 py-3 text-center text-sm font-semibold text-[#241b00] shadow-lg"
+      >
+        Application is currently under maintenance. Please check back soon.
+      </div>
 
        <BlurBlob position={{ top: '35%', left: '20%' }} size={{ width: '30%', height: '40%' }} />
 
